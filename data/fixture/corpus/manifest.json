@@ -1,0 +1,26 @@
+{
+  "version": "fixture",
+  "source": "TREC ToT 2025 / Zenodo 15356599, first 26000 IDs, dev3",
+  "seed": 42,
+  "docs": 30,
+  "id_sha256": "63fb1fec3e10373ba6d3dad28cbfa142d5dd8f7832a3e52474f203cb60a5875d",
+  "select_s": 1.6336611149963574,
+  "export_s": 2.4795938769966597,
+  "disk_mb": 0.114613,
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "queries": 6,
+  "splits": {
+    "dev3": 6
+  },
+  "qrels": 6,
+  "gold_docs": 6,
+  "coverage": 1.0,
+  "length_chars": {
+    "min": 154,
+    "max": 94173,
+    "p50": 3995,
+    "p95": 16637,
+    "p99": 94173
+  },
+  "peak_ram_prepare_mb": 44.408832
+}
