@@ -37,3 +37,10 @@ class Hit:
     score: float
     source: str
     variant_id: str
+
+@dataclass(frozen=True, slots=True)
+class Chunk:
+    chunk_id: str
+    doc_id: str
+    text: str
+    n_tokens: int
