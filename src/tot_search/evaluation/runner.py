@@ -1,0 +1,43 @@
+import json
+import platform
+from dataclasses import asdict
+from pathlib import Path
+from time import perf_counter
+
+from tot_search.contracts import Variant
+from tot_search.data.corpus import iter_ids, load_split
+from tot_search.evaluation.benchmark import peak_mb, percentiles
+from tot_search.evaluation.metrics import evaluate
+
+
+def run(root, retrieve, output, split="dev3", config=None):
+    root, output = Path(root), Path(output)
+    manifest = json.loads((root / "corpus/manifest.json").read_text())
+    queries, gold = load_split(root, split)
+    output.mkdir(parents=True, exist_ok=False)
+    retrieve(Variant("raw", "raw", queries[0].text), 100)
+    runs, times = {}, []
+    with (output / "run.jsonl").open("w") as file, (output / "trace.jsonl").open("w") as trace:
+        for query in queries:
+            start = perf_counter()
+            hits = list(retrieve(Variant("raw", "raw", query.text), 100))
+            ms = (perf_counter() - start) * 1000
+            times.append(ms)
+            runs[query.query_id] = [hit.doc_id for hit in hits]
+            for rank, hit in enumerate(hits, 1):
+                if hit.rank != rank or rank > 100:
+                    raise ValueError(f"Invalid rank for {query.query_id}")
+                print(json.dumps(dict(query_id=query.query_id, **asdict(hit))), file=file)
+            print(json.dumps(dict(query_id=query.query_id, candidates=len(hits), ms=ms)), file=trace, flush=True)
+    latency = percentiles(times)
+    stats = dict(evaluate(gold, runs), queries=len(queries), split=split, k=100,
+                 query_p50_ms=latency["p50"], query_p95_ms=latency["p95"],
+                 peak_ram_query_mb=peak_mb(), stage="retrieve", warmup=1,
+                 version=manifest["version"], id_sha256=manifest["id_sha256"],
+                 docs=manifest["docs"], platform=platform.platform(), config=config)
+    unknown = {doc_id for ids in runs.values() for doc_id in ids}
+    unknown.difference_update(iter_ids(root))
+    if unknown:
+        raise ValueError(f"Unknown doc_id: {next(iter(unknown))}")
+    (output / "metrics.json").write_text(json.dumps(stats, indent=2) + "\n")
+    return stats
