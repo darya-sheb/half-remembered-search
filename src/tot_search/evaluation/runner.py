@@ -1,5 +1,6 @@
 import json
 import platform
+from statistics import mean
 from dataclasses import asdict
 from pathlib import Path
 from time import perf_counter
@@ -16,8 +17,9 @@ def run(root, retrieve, output, split="dev3", config=None):
     queries, gold = load_split(root, split)
     output.mkdir(parents=True, exist_ok=False)
     retrieve(Variant("raw", "raw", queries[0].text), 100)
-    runs, times = {}, []
-    with (output / "run.jsonl").open("w") as file, (output / "trace.jsonl").open("w") as trace:
+    runs, times, counts = {}, [], []
+    owner = getattr(retrieve, "__self__", retrieve)
+    with (output / "run.jsonl").open("w", encoding="utf-8") as file, (output / "trace.jsonl").open("w", encoding="utf-8") as trace:
         for query in queries:
             start = perf_counter()
             hits = list(retrieve(Variant("raw", "raw", query.text), 100))
@@ -28,13 +30,25 @@ def run(root, retrieve, output, split="dev3", config=None):
                 if hit.rank != rank or rank > 100:
                     raise ValueError(f"Invalid rank for {query.query_id}")
                 print(json.dumps(dict(query_id=query.query_id, **asdict(hit))), file=file)
-            print(json.dumps(dict(query_id=query.query_id, candidates=len(hits), ms=ms)), file=trace, flush=True)
+            details = getattr(owner, "last_trace", None)
+            row = dict(query_id=query.query_id, candidates=len(hits), ms=ms)
+            if details:
+                if row.keys() & details.keys():
+                    raise ValueError("Retrieval details cannot replace existing trace fields")
+                row.update(details)
+                counts.append({key: details[key] for key in
+                               ("searches", "retrieved_candidates", "unique_candidates") if key in details})
+            print(json.dumps(row), file=trace, flush=True)
     latency = percentiles(times)
     stats = dict(evaluate(gold, runs), queries=len(queries), split=split, k=100,
                  query_p50_ms=latency["p50"], query_p95_ms=latency["p95"],
                  peak_ram_query_mb=peak_mb(), stage="retrieve", warmup=1,
                  version=manifest["version"], id_sha256=manifest["id_sha256"],
                  docs=manifest["docs"], platform=platform.platform(), config=config)
+    if counts:
+        for key in ("searches", "retrieved_candidates", "unique_candidates"):
+            if all(key in row for row in counts):
+                stats[f"{key}_mean"] = mean(row[key] for row in counts)
     unknown = {doc_id for ids in runs.values() for doc_id in ids}
     unknown.difference_update(iter_ids(root))
     if unknown:

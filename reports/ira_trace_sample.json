@@ -1,0 +1,1731 @@
+{
+  "query_id": "2001",
+  "candidates": 100,
+  "ms": 965.8851999847684,
+  "variants": [
+    {
+      "variant_id": "raw",
+      "kind": "raw",
+      "text": "I remember this old building I used to pass by in the heart of a bustling financial district, a place where the air always seemed thick with the scent of ambition and old money. The building itself was quite striking, with a facade that looked like it was carved out of some kind of pale stone, maybe marble? It had this grand, almost imposing presence, like it was watching over the street with a stern, unyielding gaze.  I think it was only a few stories tall, but it had this grand entrance that made it feel much larger than it actually was. The first floor was particularly memorable, almost like it was designed to be the most impressive part of the building. There were these large windows that seemed to peer out over the street, giving it a sense of openness despite its age.  I remember hearing stories about some kind of explosion or attack that happened there a long time ago, and they never really fixed the damage. Instead, they left it as a sort of testament to resilience or something. It's funny, because despite its historical significance, the place always seemed kind of empty whenever I walked by, like it was waiting for something to bring it back to life.  There was also this connection to another building nearby, almost like they were siblings or something. I think at one point, they were both part of some big financial institution, but that was before my time. Nowadays, it seems like it's just a relic of the past, standing there quietly amidst the chaos of the modern world.  Does anyone else remember this place? Or am I just mixing up a bunch of different memories? Would love to hear if anyone has more details or stories about it!"
+    }
+  ],
+  "branches": [
+    {
+      "source": "bm25",
+      "variant_id": "raw",
+      "requested_k": 100,
+      "hits": [
+        {
+          "doc_id": "1944821",
+          "rank": 1,
+          "score": 52.93519871931935,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "10178766",
+          "rank": 2,
+          "score": 52.744009591916836,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43219954",
+          "rank": 3,
+          "score": 49.46748709867401,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2229898",
+          "rank": 4,
+          "score": 49.3714409791769,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "13919116",
+          "rank": 5,
+          "score": 49.01808842881645,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "9046237",
+          "rank": 6,
+          "score": 48.23965091387239,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "69392159",
+          "rank": 7,
+          "score": 47.904010568557005,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68718472",
+          "rank": 8,
+          "score": 47.67211084459571,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31733423",
+          "rank": 9,
+          "score": 47.36502835929433,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "28688924",
+          "rank": 10,
+          "score": 46.56796322631766,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "24081316",
+          "rank": 11,
+          "score": 46.42465109727141,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "20556311",
+          "rank": 12,
+          "score": 46.38627400026424,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1808875",
+          "rank": 13,
+          "score": 45.81541918235584,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "28262480",
+          "rank": 14,
+          "score": 45.67547554790417,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "28399672",
+          "rank": 15,
+          "score": 44.98275369788982,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "44426817",
+          "rank": 16,
+          "score": 44.895891815018906,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1808763",
+          "rank": 17,
+          "score": 44.7159298880213,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "24989606",
+          "rank": 18,
+          "score": 44.37889178934309,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "12129089",
+          "rank": 19,
+          "score": 44.25380721894865,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "7627371",
+          "rank": 20,
+          "score": 44.08613048840476,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "6177376",
+          "rank": 21,
+          "score": 43.882428077903306,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "74852435",
+          "rank": 22,
+          "score": 43.61905716599606,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "12230956",
+          "rank": 23,
+          "score": 43.5227497249782,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2146299",
+          "rank": 24,
+          "score": 43.46315659041932,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "71494338",
+          "rank": 25,
+          "score": 43.22235176144268,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1088681",
+          "rank": 26,
+          "score": 43.05900625491962,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "40047486",
+          "rank": 27,
+          "score": 42.99049935658111,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "72172983",
+          "rank": 28,
+          "score": 42.777329758634,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "56046398",
+          "rank": 29,
+          "score": 42.74813060279798,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "610450",
+          "rank": 30,
+          "score": 42.68550938751099,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "19667093",
+          "rank": 31,
+          "score": 42.675797358059825,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "9603944",
+          "rank": 32,
+          "score": 42.52108263803095,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1808725",
+          "rank": 33,
+          "score": 42.48447883214318,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "29027734",
+          "rank": 34,
+          "score": 42.27237857494768,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "6169154",
+          "rank": 35,
+          "score": 42.08486630075458,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "39564804",
+          "rank": 36,
+          "score": 41.804100492312664,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "72090576",
+          "rank": 37,
+          "score": 41.711492832700706,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31903472",
+          "rank": 38,
+          "score": 41.597005168045726,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "19763316",
+          "rank": 39,
+          "score": 41.55786923029954,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "46719298",
+          "rank": 40,
+          "score": 41.464756188779255,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "5156785",
+          "rank": 41,
+          "score": 41.30873883079999,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "65830693",
+          "rank": 42,
+          "score": 41.21928193717587,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "16489639",
+          "rank": 43,
+          "score": 41.18802712974062,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "14544439",
+          "rank": 44,
+          "score": 41.10275160655171,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "67835367",
+          "rank": 45,
+          "score": 40.979719867863324,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "148922",
+          "rank": 46,
+          "score": 40.97469926155866,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "67664579",
+          "rank": 47,
+          "score": 40.971255132022634,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "25700759",
+          "rank": 48,
+          "score": 40.900289662307216,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "11787614",
+          "rank": 49,
+          "score": 40.89867954754834,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "10410693",
+          "rank": 50,
+          "score": 40.862972455821826,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "14703729",
+          "rank": 51,
+          "score": 40.82449815529971,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "70493603",
+          "rank": 52,
+          "score": 40.687159656404695,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "51733565",
+          "rank": 53,
+          "score": 40.62272680441575,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "72419026",
+          "rank": 54,
+          "score": 40.53524081380856,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21609550",
+          "rank": 55,
+          "score": 40.464112457608394,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2994351",
+          "rank": 56,
+          "score": 40.33649649415361,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "38891294",
+          "rank": 57,
+          "score": 40.32314443522094,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "52177389",
+          "rank": 58,
+          "score": 40.295381347200895,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68250809",
+          "rank": 59,
+          "score": 40.16068394197875,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "11927293",
+          "rank": 60,
+          "score": 40.080307115182976,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68618358",
+          "rank": 61,
+          "score": 40.03338791802102,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "74018595",
+          "rank": 62,
+          "score": 40.03050994916789,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "32812436",
+          "rank": 63,
+          "score": 39.9930516992404,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "63518500",
+          "rank": 64,
+          "score": 39.97627144169181,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "14814702",
+          "rank": 65,
+          "score": 39.97205820635264,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "69203388",
+          "rank": 66,
+          "score": 39.91981627044884,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "69551613",
+          "rank": 67,
+          "score": 39.879905151742776,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "26204022",
+          "rank": 68,
+          "score": 39.83142404959967,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2084246",
+          "rank": 69,
+          "score": 39.79692051866662,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "63973142",
+          "rank": 70,
+          "score": 39.67670514766111,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "188315",
+          "rank": 71,
+          "score": 39.67346317456553,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "36499157",
+          "rank": 72,
+          "score": 39.639881563707476,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43138644",
+          "rank": 73,
+          "score": 39.61950793127105,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "508403",
+          "rank": 74,
+          "score": 39.448020748320175,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "20030164",
+          "rank": 75,
+          "score": 39.410435849860804,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "211329",
+          "rank": 76,
+          "score": 39.36046351122605,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31153540",
+          "rank": 77,
+          "score": 39.32396249257561,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "4016325",
+          "rank": 78,
+          "score": 39.25045799201915,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "39730884",
+          "rank": 79,
+          "score": 39.24562084952865,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "12350206",
+          "rank": 80,
+          "score": 39.24220555041648,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31315211",
+          "rank": 81,
+          "score": 39.17865950192425,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "18555164",
+          "rank": 82,
+          "score": 39.10750912576842,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "8264802",
+          "rank": 83,
+          "score": 39.029696618853414,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "34336616",
+          "rank": 84,
+          "score": 38.93004982900718,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43087427",
+          "rank": 85,
+          "score": 38.91955346604338,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21312310",
+          "rank": 86,
+          "score": 38.87290148325731,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "11960762",
+          "rank": 87,
+          "score": 38.67859863317896,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68659288",
+          "rank": 88,
+          "score": 38.600225986291086,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "28739139",
+          "rank": 89,
+          "score": 38.576391282991324,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "64216481",
+          "rank": 90,
+          "score": 38.56860968559581,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "332666",
+          "rank": 91,
+          "score": 38.56844942725896,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2420742",
+          "rank": 92,
+          "score": 38.53284920732649,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "30426633",
+          "rank": 93,
+          "score": 38.52564985837956,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "34093575",
+          "rank": 94,
+          "score": 38.44384627855333,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "71484892",
+          "rank": 95,
+          "score": 38.38556231811553,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "35629817",
+          "rank": 96,
+          "score": 38.38512891091334,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "73767721",
+          "rank": 97,
+          "score": 38.27836378302932,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43951817",
+          "rank": 98,
+          "score": 38.26705446288918,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "25294423",
+          "rank": 99,
+          "score": 38.26619213248013,
+          "source": "bm25",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "49603",
+          "rank": 100,
+          "score": 38.262647074776964,
+          "source": "bm25",
+          "variant_id": "raw"
+        }
+      ]
+    },
+    {
+      "source": "dense",
+      "variant_id": "raw",
+      "requested_k": 100,
+      "hits": [
+        {
+          "doc_id": "13342480",
+          "rank": 1,
+          "score": 0.46873658895492554,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "66321016",
+          "rank": 2,
+          "score": 0.46534067392349243,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1034248",
+          "rank": 3,
+          "score": 0.4602626860141754,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "33267790",
+          "rank": 4,
+          "score": 0.4535008668899536,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "66219223",
+          "rank": 5,
+          "score": 0.4494258165359497,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "332666",
+          "rank": 6,
+          "score": 0.44882237911224365,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "35277054",
+          "rank": 7,
+          "score": 0.4470001459121704,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1700352",
+          "rank": 8,
+          "score": 0.44616150856018066,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "30443103",
+          "rank": 9,
+          "score": 0.44526445865631104,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "37752088",
+          "rank": 10,
+          "score": 0.4421597719192505,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "27048940",
+          "rank": 11,
+          "score": 0.44130828976631165,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "18238970",
+          "rank": 12,
+          "score": 0.4390445351600647,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "5748072",
+          "rank": 13,
+          "score": 0.4386926591396332,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "41236201",
+          "rank": 14,
+          "score": 0.4352725148200989,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "13268819",
+          "rank": 15,
+          "score": 0.43223410844802856,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "34081302",
+          "rank": 16,
+          "score": 0.431427001953125,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "29282209",
+          "rank": 17,
+          "score": 0.4290596842765808,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "29506455",
+          "rank": 18,
+          "score": 0.4285723865032196,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2506105",
+          "rank": 19,
+          "score": 0.4279639720916748,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1640904",
+          "rank": 20,
+          "score": 0.4272378981113434,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21385664",
+          "rank": 21,
+          "score": 0.4240211248397827,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43773427",
+          "rank": 22,
+          "score": 0.42287126183509827,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "64897323",
+          "rank": 23,
+          "score": 0.42138463258743286,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "54515196",
+          "rank": 24,
+          "score": 0.41872429847717285,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "24064666",
+          "rank": 25,
+          "score": 0.41660642623901367,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "20589818",
+          "rank": 26,
+          "score": 0.41583627462387085,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31131550",
+          "rank": 27,
+          "score": 0.41550660133361816,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68209759",
+          "rank": 28,
+          "score": 0.41537803411483765,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "71689114",
+          "rank": 29,
+          "score": 0.41528716683387756,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "3743685",
+          "rank": 30,
+          "score": 0.4151056706905365,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21811641",
+          "rank": 31,
+          "score": 0.4147137403488159,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "74956831",
+          "rank": 32,
+          "score": 0.4147028625011444,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "66663338",
+          "rank": 33,
+          "score": 0.4143184721469879,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "47437716",
+          "rank": 34,
+          "score": 0.41307276487350464,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "34070706",
+          "rank": 35,
+          "score": 0.4130557179450989,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "30257142",
+          "rank": 36,
+          "score": 0.4118999242782593,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43437183",
+          "rank": 37,
+          "score": 0.41137245297431946,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21609550",
+          "rank": 38,
+          "score": 0.41122937202453613,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "41787077",
+          "rank": 39,
+          "score": 0.4101039171218872,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "68289612",
+          "rank": 40,
+          "score": 0.4086567759513855,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "71317990",
+          "rank": 41,
+          "score": 0.40753722190856934,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "20556311",
+          "rank": 42,
+          "score": 0.4073792099952698,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "5657037",
+          "rank": 43,
+          "score": 0.40652647614479065,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "434124",
+          "rank": 44,
+          "score": 0.40647798776626587,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "69844126",
+          "rank": 45,
+          "score": 0.4062514901161194,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1808725",
+          "rank": 46,
+          "score": 0.40552037954330444,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "63875946",
+          "rank": 47,
+          "score": 0.4048883318901062,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "62096673",
+          "rank": 48,
+          "score": 0.4044041633605957,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "3841860",
+          "rank": 49,
+          "score": 0.4041630029678345,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "54864409",
+          "rank": 50,
+          "score": 0.40401607751846313,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "72409646",
+          "rank": 51,
+          "score": 0.40222886204719543,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "43729898",
+          "rank": 52,
+          "score": 0.40181708335876465,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "50881260",
+          "rank": 53,
+          "score": 0.40133899450302124,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "39642748",
+          "rank": 54,
+          "score": 0.40088117122650146,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "56402031",
+          "rank": 55,
+          "score": 0.4008314609527588,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "12088920",
+          "rank": 56,
+          "score": 0.400348961353302,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "34449206",
+          "rank": 57,
+          "score": 0.40021786093711853,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31794360",
+          "rank": 58,
+          "score": 0.4001530408859253,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2983497",
+          "rank": 59,
+          "score": 0.4000619053840637,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "74867358",
+          "rank": 60,
+          "score": 0.39930230379104614,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "52883976",
+          "rank": 61,
+          "score": 0.3984341621398926,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "21628494",
+          "rank": 62,
+          "score": 0.3983605206012726,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "73288090",
+          "rank": 63,
+          "score": 0.39829587936401367,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "32250384",
+          "rank": 64,
+          "score": 0.3980697691440582,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "25690499",
+          "rank": 65,
+          "score": 0.3979976773262024,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "10193537",
+          "rank": 66,
+          "score": 0.3977217674255371,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "18747110",
+          "rank": 67,
+          "score": 0.3975963592529297,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "61680339",
+          "rank": 68,
+          "score": 0.3975740969181061,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "67950630",
+          "rank": 69,
+          "score": 0.396725594997406,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "9013578",
+          "rank": 70,
+          "score": 0.3966159224510193,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "13099085",
+          "rank": 71,
+          "score": 0.3965147137641907,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "31370202",
+          "rank": 72,
+          "score": 0.3960481882095337,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "4900999",
+          "rank": 73,
+          "score": 0.3959536552429199,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "55492755",
+          "rank": 74,
+          "score": 0.3955569565296173,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "11299570",
+          "rank": 75,
+          "score": 0.39548760652542114,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "2820705",
+          "rank": 76,
+          "score": 0.39501166343688965,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "18865590",
+          "rank": 77,
+          "score": 0.39484918117523193,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "54769932",
+          "rank": 78,
+          "score": 0.3941841721534729,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "73324912",
+          "rank": 79,
+          "score": 0.3927769064903259,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "72514030",
+          "rank": 80,
+          "score": 0.3923448920249939,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "53700030",
+          "rank": 81,
+          "score": 0.3913550078868866,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "70019911",
+          "rank": 82,
+          "score": 0.3911689519882202,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "61622",
+          "rank": 83,
+          "score": 0.39101743698120117,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "485566",
+          "rank": 84,
+          "score": 0.3908708691596985,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "50130755",
+          "rank": 85,
+          "score": 0.3908015489578247,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "35973249",
+          "rank": 86,
+          "score": 0.3907085955142975,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "36997840",
+          "rank": 87,
+          "score": 0.3906318247318268,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "18957945",
+          "rank": 88,
+          "score": 0.3905872702598572,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "23226630",
+          "rank": 89,
+          "score": 0.39039331674575806,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "32200494",
+          "rank": 90,
+          "score": 0.39006221294403076,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "24890663",
+          "rank": 91,
+          "score": 0.3898744583129883,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "11274546",
+          "rank": 92,
+          "score": 0.38939911127090454,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "51181906",
+          "rank": 93,
+          "score": 0.38926541805267334,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "70496709",
+          "rank": 94,
+          "score": 0.3888183832168579,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "24016520",
+          "rank": 95,
+          "score": 0.3887414336204529,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "62020046",
+          "rank": 96,
+          "score": 0.3882791996002197,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "41245304",
+          "rank": 97,
+          "score": 0.38784241676330566,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "60765926",
+          "rank": 98,
+          "score": 0.3875998854637146,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "17648132",
+          "rank": 99,
+          "score": 0.38669532537460327,
+          "source": "dense",
+          "variant_id": "raw"
+        },
+        {
+          "doc_id": "1072937",
+          "rank": 100,
+          "score": 0.38667741417884827,
+          "source": "dense",
+          "variant_id": "raw"
+        }
+      ]
+    }
+  ],
+  "rrf_ranks": {
+    "20556311": 1,
+    "332666": 2,
+    "1808725": 3,
+    "21609550": 4,
+    "13342480": 5,
+    "1944821": 6,
+    "10178766": 7,
+    "66321016": 8,
+    "1034248": 9,
+    "43219954": 10,
+    "2229898": 11,
+    "33267790": 12,
+    "13919116": 13,
+    "66219223": 14,
+    "9046237": 15,
+    "35277054": 16,
+    "69392159": 17,
+    "1700352": 18,
+    "68718472": 19,
+    "30443103": 20,
+    "31733423": 21,
+    "28688924": 22,
+    "37752088": 23,
+    "24081316": 24,
+    "27048940": 25,
+    "18238970": 26,
+    "1808875": 27,
+    "5748072": 28,
+    "28262480": 29,
+    "41236201": 30,
+    "13268819": 31,
+    "28399672": 32,
+    "34081302": 33,
+    "44426817": 34,
+    "1808763": 35,
+    "29282209": 36,
+    "24989606": 37,
+    "29506455": 38,
+    "12129089": 39,
+    "2506105": 40,
+    "1640904": 41,
+    "7627371": 42,
+    "21385664": 43,
+    "6177376": 44,
+    "43773427": 45,
+    "74852435": 46,
+    "12230956": 47,
+    "64897323": 48,
+    "2146299": 49,
+    "54515196": 50,
+    "24064666": 51,
+    "71494338": 52,
+    "1088681": 53,
+    "20589818": 54,
+    "31131550": 55,
+    "40047486": 56,
+    "68209759": 57,
+    "72172983": 58,
+    "56046398": 59,
+    "71689114": 60,
+    "3743685": 61,
+    "610450": 62,
+    "19667093": 63,
+    "21811641": 64,
+    "74956831": 65,
+    "9603944": 66,
+    "66663338": 67,
+    "29027734": 68,
+    "47437716": 69,
+    "34070706": 70,
+    "6169154": 71,
+    "30257142": 72,
+    "39564804": 73,
+    "43437183": 74,
+    "72090576": 75,
+    "31903472": 76,
+    "19763316": 77,
+    "41787077": 78,
+    "46719298": 79,
+    "68289612": 80,
+    "5156785": 81,
+    "71317990": 82,
+    "65830693": 83,
+    "16489639": 84,
+    "5657037": 85,
+    "14544439": 86,
+    "434124": 87,
+    "67835367": 88,
+    "69844126": 89,
+    "148922": 90,
+    "63875946": 91,
+    "67664579": 92,
+    "25700759": 93,
+    "62096673": 94,
+    "11787614": 95,
+    "3841860": 96,
+    "10410693": 97,
+    "54864409": 98,
+    "14703729": 99,
+    "72409646": 100,
+    "43729898": 101,
+    "70493603": 102,
+    "50881260": 103,
+    "51733565": 104,
+    "39642748": 105,
+    "72419026": 106,
+    "56402031": 107,
+    "12088920": 108,
+    "2994351": 109,
+    "34449206": 110,
+    "38891294": 111,
+    "31794360": 112,
+    "52177389": 113,
+    "2983497": 114,
+    "68250809": 115,
+    "11927293": 116,
+    "74867358": 117,
+    "52883976": 118,
+    "68618358": 119,
+    "21628494": 120,
+    "74018595": 121,
+    "32812436": 122,
+    "73288090": 123,
+    "32250384": 124,
+    "63518500": 125,
+    "14814702": 126,
+    "25690499": 127,
+    "10193537": 128,
+    "69203388": 129,
+    "18747110": 130,
+    "69551613": 131,
+    "26204022": 132,
+    "61680339": 133,
+    "2084246": 134,
+    "67950630": 135,
+    "63973142": 136,
+    "9013578": 137,
+    "13099085": 138,
+    "188315": 139,
+    "31370202": 140,
+    "36499157": 141,
+    "43138644": 142,
+    "4900999": 143,
+    "508403": 144,
+    "55492755": 145,
+    "11299570": 146,
+    "20030164": 147,
+    "211329": 148,
+    "2820705": 149,
+    "18865590": 150,
+    "31153540": 151,
+    "4016325": 152,
+    "54769932": 153,
+    "39730884": 154,
+    "73324912": 155,
+    "12350206": 156,
+    "72514030": 157,
+    "31315211": 158,
+    "53700030": 159,
+    "18555164": 160,
+    "70019911": 161,
+    "61622": 162,
+    "8264802": 163,
+    "34336616": 164,
+    "485566": 165,
+    "43087427": 166,
+    "50130755": 167,
+    "21312310": 168,
+    "35973249": 169,
+    "11960762": 170,
+    "36997840": 171,
+    "18957945": 172,
+    "68659288": 173,
+    "23226630": 174,
+    "28739139": 175,
+    "32200494": 176,
+    "64216481": 177,
+    "24890663": 178,
+    "11274546": 179,
+    "2420742": 180,
+    "30426633": 181,
+    "51181906": 182,
+    "34093575": 183,
+    "70496709": 184,
+    "24016520": 185,
+    "71484892": 186,
+    "35629817": 187,
+    "62020046": 188,
+    "41245304": 189,
+    "73767721": 190,
+    "43951817": 191,
+    "60765926": 192,
+    "17648132": 193,
+    "25294423": 194,
+    "1072937": 195,
+    "49603": 196
+  },
+  "final_ranks": {
+    "20556311": 1,
+    "332666": 2,
+    "1808725": 3,
+    "21609550": 4,
+    "13342480": 5,
+    "1944821": 6,
+    "10178766": 7,
+    "66321016": 8,
+    "1034248": 9,
+    "43219954": 10,
+    "2229898": 11,
+    "33267790": 12,
+    "13919116": 13,
+    "66219223": 14,
+    "9046237": 15,
+    "35277054": 16,
+    "69392159": 17,
+    "1700352": 18,
+    "68718472": 19,
+    "30443103": 20,
+    "31733423": 21,
+    "28688924": 22,
+    "37752088": 23,
+    "24081316": 24,
+    "27048940": 25,
+    "18238970": 26,
+    "1808875": 27,
+    "5748072": 28,
+    "28262480": 29,
+    "41236201": 30,
+    "13268819": 31,
+    "28399672": 32,
+    "34081302": 33,
+    "44426817": 34,
+    "1808763": 35,
+    "29282209": 36,
+    "24989606": 37,
+    "29506455": 38,
+    "12129089": 39,
+    "2506105": 40,
+    "1640904": 41,
+    "7627371": 42,
+    "21385664": 43,
+    "6177376": 44,
+    "43773427": 45,
+    "74852435": 46,
+    "12230956": 47,
+    "64897323": 48,
+    "2146299": 49,
+    "54515196": 50,
+    "24064666": 51,
+    "71494338": 52,
+    "1088681": 53,
+    "20589818": 54,
+    "31131550": 55,
+    "40047486": 56,
+    "68209759": 57,
+    "72172983": 58,
+    "56046398": 59,
+    "71689114": 60,
+    "3743685": 61,
+    "610450": 62,
+    "19667093": 63,
+    "21811641": 64,
+    "74956831": 65,
+    "9603944": 66,
+    "66663338": 67,
+    "29027734": 68,
+    "47437716": 69,
+    "34070706": 70,
+    "6169154": 71,
+    "30257142": 72,
+    "39564804": 73,
+    "43437183": 74,
+    "72090576": 75,
+    "31903472": 76,
+    "19763316": 77,
+    "41787077": 78,
+    "46719298": 79,
+    "68289612": 80,
+    "5156785": 81,
+    "71317990": 82,
+    "65830693": 83,
+    "16489639": 84,
+    "5657037": 85,
+    "14544439": 86,
+    "434124": 87,
+    "67835367": 88,
+    "69844126": 89,
+    "148922": 90,
+    "63875946": 91,
+    "67664579": 92,
+    "25700759": 93,
+    "62096673": 94,
+    "11787614": 95,
+    "3841860": 96,
+    "10410693": 97,
+    "54864409": 98,
+    "14703729": 99,
+    "72409646": 100
+  },
+  "searches": 2,
+  "retrieved_candidates": 200,
+  "unique_candidates": 196
+}

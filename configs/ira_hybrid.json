@@ -1,0 +1,21 @@
+{
+  "version": "full_500k_v1",
+  "id_sha256": "cd96b5b2e895ed6fd8b566ddc965affc43856284f28dd225fd60b1cfc5c618af",
+  "source": "hybrid",
+  "query_mode": "raw_deep",
+  "depth": 100,
+  "rrf_constant": 60,
+  "bm25": {
+    "max_df": 0.03
+  },
+  "dense": {
+    "storage_name": "lead",
+    "index_name": "flat.faiss",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "n_threads": 4,
+    "device": "cpu",
+    "candidate_k": 500
+  },
+  "selected_on": "dev3",
+  "selection_rule": "dev3 MRR@10, then Success@100, then lower end-to-end p95"
+}

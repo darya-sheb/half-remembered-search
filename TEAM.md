@@ -5,7 +5,7 @@
 <a id="setup"></a>
 ## 1. Установка и проверка на фикстуре
 
-Нужны Python 3.11+ и SQLite с FTS5. Для скачивания корпуса понадобится `curl`. На Windows запускайте команды в WSL.
+Нужны Python 3.11+ и SQLite с FTS5. Для скачивания корпуса понадобится `curl`. На Windows можно использовать PowerShell или WSL.
 
 ```bash
 git clone https://github.com/darya-sheb/half-remembered-search.git
@@ -16,7 +16,16 @@ python -m pip install -e '.[dev]'
 python -m pytest -q
 ```
 
-В новом терминале достаточно перейти в корень проекта и выполнить `source .venv/bin/activate`. В ноутбуке выберите ядро из `.venv`.
+В PowerShell после клонирования и перехода в папку проекта:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e '.[dev]'
+python -m pytest -q
+```
+
+В новом терминале перейдите в корень проекта и активируйте окружение: `source .venv/bin/activate` в bash или `.\.venv\Scripts\Activate.ps1` в PowerShell. В ноутбуке выберите ядро из `.venv`.
 
 Проверка поиска и оценки на фикстуре.
 

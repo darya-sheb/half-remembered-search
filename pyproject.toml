@@ -13,10 +13,11 @@ dependencies = [
     "transformers>=4.40",
     "sentence-transformers>=3.0",
     "faiss-cpu>=1.8",
+    "psutil>=5.9; sys_platform == 'win32'",
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "ipykernel>=6"]
 
 [project.scripts]
 tot = "tot_search.cli:main"
