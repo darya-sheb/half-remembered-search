@@ -1,0 +1,6716 @@
+{
+  "lead": {
+    "MRR@10": 0.3969209014451552,
+    "Success@10": 0.625,
+    "Success@100": 0.8936567164179104,
+    "queries": 536,
+    "split": "dev3",
+    "k": 100,
+    "query_p50_ms": 8.980915998108685,
+    "query_p95_ms": 19.240666995756328,
+    "peak_ram_query_mb": 672.350208,
+    "stage": "retrieve",
+    "warmup": 1,
+    "version": "pilot",
+    "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+    "docs": 10000,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "config": {
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "scheme": "lead",
+      "index": "FlatIP",
+      "k": 100,
+      "candidate_k": 500,
+      "max_tokens": 256,
+      "overlap": 32,
+      "max_doc_tokens": 2048,
+      "device": "mps:0",
+      "threads": 1,
+      "cache": false,
+      "platform": "macOS-26.6.2-arm64-arm-64bit"
+    },
+    "index_query_p50_ms": 0.4700000281445682,
+    "index_query_p95_ms": 0.5293330177664757,
+    "index_latency_scope": "FlatIP and article deduplication, shared preencoded queries",
+    "candidates": [
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      }
+    ],
+    "build": {
+      "signature": {
+        "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "max_tokens": 256,
+        "overlap": 32,
+        "max_doc_tokens": 2048,
+        "scheme": "lead",
+        "threads": 1,
+        "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "packages": {
+          "numpy": "2.4.6",
+          "pyarrow": "26.0.1",
+          "torch": "2.15.0",
+          "transformers": "5.27.1",
+          "sentence-transformers": "6.3.0",
+          "faiss-cpu": "1.16.1"
+        },
+        "code_sha256": "9d0f88b08d27175cdb482fd906fd4bf36530d9770487bc8dfd3b19929576612c"
+      },
+      "chunk_time_s": 4.960445249977056,
+      "chunk_stats": {
+        "total_docs": 10000,
+        "truncated_docs": 5728,
+        "truncated_ratio": 0.5728
+      },
+      "encoding": {
+        "encode_time_s": null,
+        "vectors_disk_mb": 15.360128,
+        "rows": 10000,
+        "device": "external",
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "verification_min_cosine": 0.9999998807907104
+      },
+      "index": {
+        "index_type": "FlatIP",
+        "build_time_s": 0.01455845800228417,
+        "peak_ram_build_mb": 805.093376,
+        "disk_mb": 15.360045,
+        "rows": 10000,
+        "dim": 384
+      },
+      "peak_ram_build_mb": 805.10976,
+      "external_lead_vectors": true,
+      "n_vectors": 10000,
+      "packages": {
+        "numpy": "2.4.6",
+        "pyarrow": "26.0.1",
+        "torch": "2.15.0",
+        "transformers": "5.27.1",
+        "sentence-transformers": "6.3.0",
+        "faiss-cpu": "1.16.1"
+      }
+    }
+  },
+  "recursive": {
+    "MRR@10": 0.43694918265813787,
+    "Success@10": 0.6902985074626866,
+    "Success@100": 0.9309701492537313,
+    "queries": 536,
+    "split": "dev3",
+    "k": 100,
+    "query_p50_ms": 10.86566603044048,
+    "query_p95_ms": 23.955749988090247,
+    "peak_ram_query_mb": 717.406208,
+    "stage": "retrieve",
+    "warmup": 1,
+    "version": "pilot",
+    "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+    "docs": 10000,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "config": {
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "scheme": "recursive",
+      "index": "FlatIP",
+      "k": 100,
+      "candidate_k": 500,
+      "max_tokens": 256,
+      "overlap": 32,
+      "max_doc_tokens": 2048,
+      "device": "mps:0",
+      "threads": 1,
+      "cache": false,
+      "platform": "macOS-26.6.2-arm64-arm-64bit"
+    },
+    "index_query_p50_ms": 1.7729999963194132,
+    "index_query_p95_ms": 2.2966249962337315,
+    "index_latency_scope": "FlatIP and article deduplication, shared preencoded queries",
+    "candidates": [
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      }
+    ],
+    "build": {
+      "signature": {
+        "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "max_tokens": 256,
+        "overlap": 32,
+        "max_doc_tokens": 2048,
+        "scheme": "recursive",
+        "threads": 1,
+        "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "packages": {
+          "numpy": "2.4.6",
+          "pyarrow": "26.0.1",
+          "torch": "2.15.0",
+          "transformers": "5.27.1",
+          "sentence-transformers": "6.3.0",
+          "faiss-cpu": "1.16.1"
+        },
+        "code_sha256": "9d0f88b08d27175cdb482fd906fd4bf36530d9770487bc8dfd3b19929576612c"
+      },
+      "chunk_time_s": 17.08532854099758,
+      "chunk_stats": {
+        "total_docs": 10000,
+        "total_chunks": 36132,
+        "truncated_docs": 941,
+        "truncated_ratio": 0.0941,
+        "max_tokens": 256,
+        "overlap": 32,
+        "max_doc_tokens": 2048
+      },
+      "encoding": {
+        "encode_time_s": 177.78177275002236,
+        "docs_per_s": 203.2379328943071,
+        "peak_ram_encode_mb": 917.438464,
+        "vectors_disk_mb": 55.49888,
+        "rows": 36132,
+        "shards": 1,
+        "device": "mps:0",
+        "model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "index": {
+        "index_type": "FlatIP",
+        "build_time_s": 0.2306150840013288,
+        "peak_ram_build_mb": 917.438464,
+        "disk_mb": 55.498797,
+        "rows": 36132,
+        "dim": 384
+      },
+      "peak_ram_build_mb": 917.438464,
+      "external_lead_vectors": false,
+      "n_vectors": 36132,
+      "packages": {
+        "numpy": "2.4.6",
+        "pyarrow": "26.0.1",
+        "torch": "2.15.0",
+        "transformers": "5.27.1",
+        "sentence-transformers": "6.3.0",
+        "faiss-cpu": "1.16.1"
+      }
+    }
+  },
+  "fixed": {
+    "MRR@10": 0.43681740108978917,
+    "Success@10": 0.6940298507462687,
+    "Success@100": 0.9235074626865671,
+    "queries": 536,
+    "split": "dev3",
+    "k": 100,
+    "query_p50_ms": 8.681625011377037,
+    "query_p95_ms": 10.566583019681275,
+    "peak_ram_query_mb": 708.263936,
+    "stage": "retrieve",
+    "warmup": 1,
+    "version": "pilot",
+    "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+    "docs": 10000,
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "config": {
+      "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "scheme": "fixed",
+      "index": "FlatIP",
+      "k": 100,
+      "candidate_k": 500,
+      "max_tokens": 256,
+      "overlap": 32,
+      "max_doc_tokens": 2048,
+      "device": "mps:0",
+      "threads": 1,
+      "cache": false,
+      "platform": "macOS-26.6.2-arm64-arm-64bit"
+    },
+    "index_query_p50_ms": 1.0312910308130085,
+    "index_query_p95_ms": 1.3319579884409904,
+    "index_latency_scope": "FlatIP and article deduplication, shared preencoded queries",
+    "candidates": [
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      },
+      {
+        "chunks": 500,
+        "articles": 100
+      }
+    ],
+    "build": {
+      "signature": {
+        "id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "max_tokens": 256,
+        "overlap": 32,
+        "max_doc_tokens": 2048,
+        "scheme": "fixed",
+        "threads": 1,
+        "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+        "packages": {
+          "numpy": "2.4.6",
+          "pyarrow": "26.0.1",
+          "torch": "2.15.0",
+          "transformers": "5.27.1",
+          "sentence-transformers": "6.3.0",
+          "faiss-cpu": "1.16.1"
+        },
+        "code_sha256": "9d0f88b08d27175cdb482fd906fd4bf36530d9770487bc8dfd3b19929576612c"
+      },
+      "chunk_time_s": 17.21055887499824,
+      "chunk_stats": {
+        "total_docs": 10000,
+        "total_chunks": 31649,
+        "truncated_docs": 941,
+        "truncated_ratio": 0.0941,
+        "max_tokens": 256,
+        "overlap": 32,
+        "max_doc_tokens": 2048
+      },
+      "encoding": {
+        "encode_time_s": 171.1886722079944,
+        "docs_per_s": 184.877887022492,
+        "peak_ram_encode_mb": 897.138688,
+        "vectors_disk_mb": 48.612992,
+        "rows": 31649,
+        "shards": 1,
+        "device": "mps:0",
+        "model": "sentence-transformers/all-MiniLM-L6-v2"
+      },
+      "index": {
+        "index_type": "FlatIP",
+        "build_time_s": 0.12295537500176579,
+        "peak_ram_build_mb": 897.138688,
+        "disk_mb": 48.612909,
+        "rows": 31649,
+        "dim": 384
+      },
+      "peak_ram_build_mb": 897.138688,
+      "external_lead_vectors": false,
+      "n_vectors": 31649,
+      "packages": {
+        "numpy": "2.4.6",
+        "pyarrow": "26.0.1",
+        "torch": "2.15.0",
+        "transformers": "5.27.1",
+        "sentence-transformers": "6.3.0",
+        "faiss-cpu": "1.16.1"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "weight": 0.0,
+  "n_topics": 32,
+  "model": "storage/runs/liza/pilot/e4/topics.joblib",
+  "trained_on": "pilot",
+  "training_id_sha256": "f3aeddee2fa056439717321d57e269ba43a310f31c376448e79568faadcbd2a1",
+  "selection_split": "dev3",
+  "candidate_pool": "E1 raw BM25 + lead FlatIP + RRF top-100",
+  "selected_weights": {
+    "pilot": 0.0,
+    "full_500k_v1": 0.0
+  }
+}
