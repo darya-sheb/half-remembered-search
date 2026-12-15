@@ -1,0 +1,70 @@
+{
+  "status": "depth_completed_llm_pending",
+  "depth": {
+    "version": "full_500k_v1",
+    "id_sha256": "cd96b5b2e895ed6fd8b566ddc965affc43856284f28dd225fd60b1cfc5c618af",
+    "split": "dev3",
+    "queries": 536,
+    "metrics": {
+      "fixed_100": {
+        "MRR@10": 0.3786506455816157,
+        "Success@10": 0.5652985074626866,
+        "Success@100": 0.7257462686567164,
+        "union_success": 0.7854477611940298,
+        "union_success_queries": 421,
+        "rrf_dropped_queries": 32,
+        "unique_candidates_mean": 195.96641791044777,
+        "query_mode": "raw",
+        "depth": 100,
+        "replay_analysis_s": 2.4649147000163794,
+        "query_p95_ms": null
+      },
+      "fixed_200": {
+        "MRR@10": 0.39715114901682064,
+        "Success@10": 0.5895522388059702,
+        "Success@100": 0.75,
+        "union_success": 0.8470149253731343,
+        "union_success_queries": 454,
+        "rrf_dropped_queries": 52,
+        "unique_candidates_mean": 390.7686567164179,
+        "query_mode": "raw",
+        "depth": 200,
+        "replay_analysis_s": 4.236962999973912,
+        "query_p95_ms": null
+      },
+      "fixed_300": {
+        "MRR@10": 0.4013925906183369,
+        "Success@10": 0.5988805970149254,
+        "Success@100": 0.753731343283582,
+        "union_success": 0.8638059701492538,
+        "union_success_queries": 463,
+        "rrf_dropped_queries": 59,
+        "unique_candidates_mean": 584.7835820895523,
+        "query_mode": "raw",
+        "depth": 300,
+        "replay_analysis_s": 5.160894800035749,
+        "query_p95_ms": 1174.6221999637783
+      },
+      "raw_deep": {
+        "MRR@10": 0.38341699241885807,
+        "Success@10": 0.5708955223880597,
+        "Success@100": 0.7350746268656716,
+        "union_success": 0.7966417910447762,
+        "union_success_queries": 427,
+        "rrf_dropped_queries": 33,
+        "unique_candidates_mean": 238.83768656716418,
+        "query_mode": "raw_deep",
+        "depth": 100,
+        "replay_analysis_s": 2.6589682000339963,
+        "query_p95_ms": 1438.085800036788
+      }
+    },
+    "selected_mode": "fixed_300",
+    "query_mode": "raw",
+    "depth": 300,
+    "selection_rule": "MRR@10, Success@100, then lower measured search p95",
+    "source_sha256": "a8075f5cbfd1d18c214e409218ac63a2df5cb955e20622da2eb1f9073dd0be50"
+  },
+  "query": null,
+  "service": {}
+}
