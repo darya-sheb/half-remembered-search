@@ -1,5 +1,6 @@
 import json
 import platform
+import sys
 from statistics import mean
 from dataclasses import asdict
 from pathlib import Path
@@ -11,7 +12,7 @@ from tot_search.evaluation.benchmark import peak_mb, percentiles
 from tot_search.evaluation.metrics import evaluate
 
 
-def run(root, retrieve, output, split="dev3", config=None):
+def run(root, retrieve, output, split="dev3", config=None, *, progress=False):
     root, output = Path(root), Path(output)
     manifest = json.loads((root / "corpus/manifest.json").read_text())
     queries, gold = load_split(root, split)
@@ -20,7 +21,7 @@ def run(root, retrieve, output, split="dev3", config=None):
     runs, times, counts = {}, [], []
     owner = getattr(retrieve, "__self__", retrieve)
     with (output / "run.jsonl").open("w", encoding="utf-8") as file, (output / "trace.jsonl").open("w", encoding="utf-8") as trace:
-        for query in queries:
+        for i, query in enumerate(queries, 1):
             start = perf_counter()
             hits = list(retrieve(Variant("raw", "raw", query.text), 100))
             ms = (perf_counter() - start) * 1000
@@ -39,6 +40,8 @@ def run(root, retrieve, output, split="dev3", config=None):
                 counts.append({key: details[key] for key in
                                ("searches", "retrieved_candidates", "unique_candidates") if key in details})
             print(json.dumps(row), file=trace, flush=True)
+            if progress and (i == 1 or i % 50 == 0 or i == len(queries)):
+                print(f"{split}: {i}/{len(queries)}", file=sys.stderr, flush=True)
     latency = percentiles(times)
     stats = dict(evaluate(gold, runs), queries=len(queries), split=split, k=100,
                  query_p50_ms=latency["p50"], query_p95_ms=latency["p95"],

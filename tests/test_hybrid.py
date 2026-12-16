@@ -85,6 +85,21 @@ def test_pipeline_modes_depth_control_and_duplicate_variants():
     assert single.last_trace["searches"] == 0
 
 
+def test_weighted_pipeline_applies_weights_in_bm25_dense_order():
+    def bm25(variant, k):
+        return [Hit("z", 1, 0, "bm25", variant.variant_id)]
+
+    def dense(variant, k):
+        return [Hit("a", 1, 0, "dense", variant.variant_id)]
+
+    query = Variant("q", "raw", "a film")
+    assert Pipeline(bm25, dense).retrieve(query, 1)[0].doc_id == "a"
+    weighted = Pipeline(bm25, dense, branch_weights=(2, 1))
+    hits = weighted.retrieve(query, 2)
+    assert [hit.doc_id for hit in hits] == ["z", "a"]
+    assert hits[0].score == pytest.approx(2 / 61)
+
+
 def test_pipeline_rejects_broken_branch_contract():
     def duplicate(variant, k):
         return [Hit("x", 1, 1.0, "stub", "v"), Hit("x", 2, 0.0, "stub", "v")]

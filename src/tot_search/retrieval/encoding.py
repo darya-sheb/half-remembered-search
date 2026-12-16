@@ -1,4 +1,5 @@
 import json
+import sys
 from pathlib import Path
 from time import perf_counter
 
@@ -22,12 +23,12 @@ def pick_device(device=None):
         return "mps"
     return "cpu"
 
-def load_model(model_name=MODEL_NAME, device=None):
+def load_model(model_name=MODEL_NAME, device=None, revision=None):
     dev = pick_device(device)
     try:
-        model = SentenceTransformer(model_name, device=dev, local_files_only=True)
+        model = SentenceTransformer(model_name, device=dev, revision=revision, local_files_only=True)
     except OSError:
-        model = SentenceTransformer(model_name, device=dev)
+        model = SentenceTransformer(model_name, device=dev, revision=revision)
     model.max_seq_length = 256
     return model
 
@@ -41,7 +42,8 @@ def encode_texts(model, texts, batch_size=128):
     )
     return np.asarray(vecs, dtype=np.float32)
 
-def encode_chunks(chunks, out_dir, model_name=MODEL_NAME, batch_size=128, shard_size=50_000, device=None):
+def encode_chunks(chunks, out_dir, model_name=MODEL_NAME, batch_size=128, shard_size=50_000, device=None,
+                  *, revision=None, progress=False):
     start = perf_counter()
     out_dir = Path(out_dir)
     vec_dir = out_dir / "vectors"
@@ -49,7 +51,7 @@ def encode_chunks(chunks, out_dir, model_name=MODEL_NAME, batch_size=128, shard_
     for old in vec_dir.glob("part_*.npy"):
         old.unlink()
 
-    model = load_model(model_name, device)
+    model = load_model(model_name, device, revision)
     dev = str(model.device)
 
     rows = []
@@ -61,6 +63,8 @@ def encode_chunks(chunks, out_dir, model_name=MODEL_NAME, batch_size=128, shard_
         for i, chunk in enumerate(part):
             rows.append((offset + i, chunk.chunk_id, chunk.doc_id))
         shard_idx += 1
+        if progress:
+            print(f"MiniLM: {offset + len(part)}/{len(chunks)}", flush=True, file=sys.stderr)
 
     table = pa.Table.from_pydict(
         {
@@ -84,21 +88,23 @@ def encode_chunks(chunks, out_dir, model_name=MODEL_NAME, batch_size=128, shard_
         "model": model_name,
     }
 
-def build_lead_vectors(root, storage_name="lead", model_name=MODEL_NAME, batch_size=128, shard_size=50_000, device=None):
+def build_lead_vectors(root, storage_name="lead", model_name=MODEL_NAME, batch_size=128, shard_size=50_000, device=None,
+                       *, revision=None, progress=False):
     root = Path(root)
     manifest = json.loads((root / "corpus/manifest.json").read_text())
     out_dir = root / "vector_storage" / storage_name
     out_dir.mkdir(parents=True, exist_ok=True)
 
     t0 = perf_counter()
-    tokenizer = get_tokenizer(model_name)
+    tokenizer = get_tokenizer(model_name, revision)
     chunks, chunk_stats = build_lead_chunks(iter_docs(root), tokenizer=tokenizer, max_tokens=256)
     chunk_time = perf_counter() - t0
 
     if id_hash(c.doc_id for c in chunks) != manifest["id_sha256"]:
         raise ValueError("Chunk IDs differ from manifest")
 
-    enc_stats = encode_chunks(chunks, out_dir, model_name=model_name, batch_size=batch_size, shard_size=shard_size, device=device)
+    enc_stats = encode_chunks(chunks, out_dir, model_name=model_name, batch_size=batch_size,
+                              shard_size=shard_size, device=device, revision=revision, progress=progress)
     stats = {
         "id_sha256": manifest["id_sha256"],
         "chunk_time_s": chunk_time,

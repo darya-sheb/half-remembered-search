@@ -1,0 +1,13 @@
+# Install the CPU wheel for torch first, as shown in README.md.
+torch==2.6.0
+numpy==2.3.5
+scipy==1.17.0
+pyarrow==19.0.1
+faiss-cpu==1.10.0
+scikit-learn==1.8.0
+joblib==1.5.3
+threadpoolctl==3.6.0
+sentence-transformers==3.4.1
+transformers==4.49.0
+tokenizers==0.21.4
+huggingface-hub==0.36.2

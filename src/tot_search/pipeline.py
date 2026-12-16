@@ -6,7 +6,8 @@ from tot_search.text.query import rewrite
 
 
 class Pipeline:
-    def __init__(self, bm25=None, dense=None, mode="hybrid", query_mode="raw", depth=100, rrf_constant=60):
+    def __init__(self, bm25=None, dense=None, mode="hybrid", query_mode="raw", depth=100, rrf_constant=60,
+                 *, branch_weights=None):
         if mode not in {"bm25", "dense", "hybrid"}:
             raise ValueError("Unknown retrieval mode")
         if query_mode not in {"raw", "clean", "multi", "raw_deep"}:
@@ -20,6 +21,9 @@ class Pipeline:
             raise ValueError("Pass a retrieve(variant, k) callable for each selected branch")
         self.mode, self.query_mode = mode, query_mode
         self.depth, self.rrf_constant = depth, rrf_constant
+        self.branch_weights = tuple(branch_weights) if branch_weights is not None else (1,) * len(names)
+        if len(self.branch_weights) != len(names):
+            raise ValueError("Expected one RRF weight per retrieval branch")
         self.last_trace = {}
 
     def retrieve(self, variant, k=100):
@@ -63,7 +67,8 @@ class Pipeline:
             hits = [replace(h, variant_id=variant.variant_id) for h in rankings[0][:k]]
             ranks = {}
         else:
-            fused = rrf(rankings, k=len(ids), constant=self.rrf_constant, variant_id=variant.variant_id)
+            fused = rrf(rankings, k=len(ids), constant=self.rrf_constant, variant_id=variant.variant_id,
+                        weights=self.branch_weights * len(variants))
             ranks = {h.doc_id: h.rank for h in fused}
             hits = fused[:k]
         self.last_trace = dict(variants=[asdict(v) for v in variants], branches=traces, rrf_ranks=ranks,

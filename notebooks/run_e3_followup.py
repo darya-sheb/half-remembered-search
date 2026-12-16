@@ -282,7 +282,7 @@ def generate_local(args):
     target = args.output / "inputs/query_variants_dev3.jsonl"
     target.write_text("".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows), encoding="utf-8")
     runtime_meta = ROOT / "storage/local_llm/provenance.json"
-    meta = dict(source="local llama.cpp; not cloud Codex", model=args.model, queries=len(queries),
+    meta = dict(source="local llama.cpp", model=args.model, queries=len(queries),
                 input_sha256=sha256(args.output / "inputs/queries_dev3.jsonl"), output_sha256=sha256(target),
                 prompts=PROMPTS, prompt_sha256=fingerprint(PROMPTS), max_words=80,
                 postprocess="The raw model response is preserved in generations/*.jsonl; text sent to MiniLM is the first 80 whitespace-separated words.",
@@ -400,7 +400,7 @@ def report(args):
                  "python notebooks/run_e3_followup.py export-queries --root storage/full_500k_v1 --output storage/runs/ira/full_500k_v1/e3_followup",
                  "python notebooks/run_e3_followup.py depth --root storage/full_500k_v1 --output storage/runs/ira/full_500k_v1/e3_followup",
                  "python notebooks/run_e3_followup.py query --root storage/full_500k_v1 --output storage/runs/ira/full_500k_v1/e3_followup --variants storage/runs/ira/full_500k_v1/e3_followup/inputs/query_variants_dev3.jsonl",
-                 "```\n", "Варианты получены выбранной пользователем локальной моделью, а не облачным Codex. "
+                 "```\n", "Тексты вариантов генерировались локальной моделью через llama.cpp. "
                  "Промпты: `notebooks/prompts/e3_llm.md`. Модель, её ревизия, параметры runtime и SHA-256 входного "
                  "и выходного JSONL записаны в `inputs/generation_meta.json`. Вывод относится к этой модели и этим промптам. "
                  "Готовые тексты проверяются до поиска: "

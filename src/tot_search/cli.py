@@ -33,6 +33,21 @@ def main():
         if name == "evaluate":
             command.add_argument("output", type=Path)
             command.add_argument("--split", choices=["dev3", "test"], default="dev3")
+    final = commands.add_parser("final", help="Build and run the selected weighted hybrid")
+    actions = final.add_subparsers(dest="action", required=True)
+    for action in ("build", "search", "evaluate"):
+        command = actions.add_parser(action)
+        command.add_argument("root", type=Path)
+        command.add_argument("--artifacts", type=Path, help="PCA files (default: ROOT/vector_storage/lead)")
+        if action == "build":
+            command.add_argument("--encode-lead", action="store_true", help="Encode lead if rows are missing")
+        elif action == "search":
+            command.add_argument("query")
+            command.add_argument("-k", type=int, default=10, choices=range(1, 101), metavar="1..100")
+        else:
+            command.add_argument("output", type=Path)
+            command.add_argument("--split", choices=["dev3", "test"], default="test")
+            command.add_argument("--system", choices=["bm25", "hybrid"], default="hybrid")
     args = parser.parse_args()
     root = args.root
     match args.cmd:
@@ -56,4 +71,14 @@ def main():
                 hits = engine.retrieve(Variant("raw", "raw", args.query), args.k)
                 result = [dict(rank=h.rank, doc_id=h.doc_id, score=h.score, title=title, url=url)
                           for h in hits for title, url in [engine.page(h.doc_id)]]
+        case "final":
+            from tot_search import final
+
+            artifacts = args.artifacts or root / "vector_storage/lead"
+            if args.action == "build":
+                result = final.build(root, artifacts, args.encode_lead)
+            elif args.action == "search":
+                result = final.search(root, artifacts, args.query, args.k)
+            else:
+                result = final.evaluate(root, artifacts, args.output, args.split, args.system)
     print(json.dumps(result, indent=2, ensure_ascii=False))

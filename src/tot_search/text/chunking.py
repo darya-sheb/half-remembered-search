@@ -7,11 +7,11 @@ from tot_search.contracts import Chunk
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
-def get_tokenizer(model_name=MODEL_NAME):
+def get_tokenizer(model_name=MODEL_NAME, revision=None):
     try:
-        return AutoTokenizer.from_pretrained(model_name, local_files_only=True)
+        return AutoTokenizer.from_pretrained(model_name, revision=revision, local_files_only=True)
     except OSError:
-        return AutoTokenizer.from_pretrained(model_name)
+        return AutoTokenizer.from_pretrained(model_name, revision=revision)
 
 def build_lead_chunks(docs, tokenizer=None, max_tokens=256):
     tokenizer = tokenizer or get_tokenizer()
